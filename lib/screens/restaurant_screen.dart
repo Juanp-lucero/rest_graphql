@@ -3,7 +3,7 @@ import '../services/rest_service.dart';
 import '../models/restaurant.dart';
 
 class RestaurantScreen extends StatefulWidget {
-  const RestaurantScreen({Key? key}) : super(key: key);
+  const RestaurantScreen({super.key});
 
 
   @override

@@ -13,7 +13,7 @@ class CountryScreen extends StatelessWidget {
   }
   """;
 
-  const CountryScreen({Key? key}) : super(key: key);
+  const CountryScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
